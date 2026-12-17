@@ -37,10 +37,8 @@ pip install -r requirements.txt
 ```
 
 ### 4. Lancer Jupyter Notebook
-
+Une fois votre environnement virtuel activé et les dépendances installées, lancez simplement :
 ```bash
-python -m ipykernel install --user --name=churn_prediction --display-name="Python (churn_prediction)"
 jupyter notebook
 ```
-
-Sélectionnez le noyau **Python (churn_prediction)** et exécutez les cellules de haut en bas pour reproduire l'analyse et générer le fichier `prediction.csv`.
+Ouvrez le notebook et exécutez toutes les cellules de haut en bas (**Run All**) pour reproduire l'analyse et générer le fichier `prediction.csv`.
